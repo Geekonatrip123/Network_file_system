@@ -1,0 +1,6 @@
+root_directory
+10.42.0.67
+57625
+4
+root_directory/a_song_ice_fire/plot_dir/plot.txt
+done

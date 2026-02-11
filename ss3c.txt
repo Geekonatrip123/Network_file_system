@@ -1,0 +1,11 @@
+root_directory/dir_vhfih/dir_lhkzx
+10.42.0.67
+43977
+4
+/dir_ctpcj
+/dir_ctpcj/dir_apsck
+/dir_ctpcj/dir_apsck/file_hwa.txt
+/dir_ctpcj/dir_apsck/file_rkn.txt
+/dir_ctpcj/dir_hfccx
+/dir_ctpcj/dir_hfccx/here.txt
+done

@@ -1,0 +1,6 @@
+storage
+10.42.0.67
+58619
+4
+storage/dir1
+done

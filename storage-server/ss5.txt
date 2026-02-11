@@ -1,0 +1,8 @@
+root_directory/dir_psjio/dir_kgabk/dir_jtngu
+10.42.0.67
+60228
+4
+/dir_sptuh
+/dir_sptuh/file_nda.txt
+/dir_sptuh/file_ytw.txt
+done
